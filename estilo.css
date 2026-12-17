@@ -41,7 +41,7 @@ footer{background:#08150f;color:#cfdad6;text-align:center;padding:34px 0 100px}.
 .flutuante svg{width:32px;height:32px}
 .flutuante>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-@media(max-width:820px){nav{display:none}section{padding:52px 0}.hero{display:block;min-height:0;padding:32px 0 44px}.hero .fundo{top:28px;bottom:auto;right:auto;left:50%;transform:translateX(-50%);width:min(100%,560px);height:auto;max-width:none}.hero::after{background:#08150fb8}.hero .wrap{display:block}.hero .texto{max-width:none;text-shadow:0 1px 8px #000c}.hero .btn{text-shadow:none}.acoes .btn{width:100%}}
+@media(max-width:820px){nav{display:none}section{padding:52px 0}.hero{--foto:min(100vw,520px);display:block;min-height:0;padding:36px 0 calc(var(--foto) * .86)}.hero .fundo{right:auto;left:50%;transform:translateX(-50%);width:var(--foto);height:auto;max-width:none}.hero::after{background:linear-gradient(0deg,#08150f1a 0,#08150f40 calc(var(--foto) * .62),#08150ff2 calc(var(--foto) * .88))}.hero .wrap{display:block}.acoes .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Animações */
