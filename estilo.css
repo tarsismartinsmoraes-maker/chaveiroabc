@@ -39,3 +39,25 @@ footer{background:#08150f;color:#cfdad6;text-align:center;padding:34px 0 100px}.
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:820px){nav{display:none}section{padding:52px 0}.hero{background:linear-gradient(#08150fcc,#08150fdd),url(img/hero.webp) 75% center/cover,var(--verde);padding:60px 0}.acoes .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Animações */
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1)}
+.surge{opacity:0;transform:translateY(20px)}
+.surge.visivel{opacity:1;transform:none;transition:opacity .5s var(--ease-out),transform .5s var(--ease-out)}
+.hero .wrap>*{animation:entra .6s var(--ease-out) backwards}
+.hero .wrap>:nth-child(2){animation-delay:70ms}
+.hero .wrap>:nth-child(3){animation-delay:140ms}
+.hero .wrap>:nth-child(4){animation-delay:210ms}
+@keyframes entra{from{opacity:0;transform:translateY(20px)}}
+.btn{transition:transform .16s var(--ease-out),filter .16s ease}
+.btn:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){
+  .card:not(.surge){transition:transform .2s var(--ease-out),box-shadow .2s ease}
+  .card:not(.surge):hover{transform:translateY(-5px);box-shadow:0 16px 36px #0f2a2426}
+}
+@media(prefers-reduced-motion:reduce){
+  .surge,.surge.visivel{transform:none}
+  .hero .wrap>*{animation-name:aparece}
+  .card:hover,.btn:active{transform:none!important}
+}
+@keyframes aparece{from{opacity:0}}
